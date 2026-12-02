@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <sub>Formerly <b>Coolify Manager</b>. An independent community project, not affiliated with, endorsed by, or maintained by the Coolify team.</sub>
+  <sub><b>Unofficial.</b> An independent community project, not affiliated with, endorsed by, or maintained by the Coolify team. Formerly <b>Coolify Manager</b>.</sub>
 </p>
 
 <p align="center">
@@ -21,6 +21,12 @@
 <p align="center">
   <img src="assets/screenshot.png" alt="Deckhand for Coolify screenshot" width="600">
 </p>
+
+## Download
+
+- **Chrome**: [Chrome Web Store](https://chromewebstore.google.com/detail/dmcclgoafojpjaflnggcnmhbenplnmpi)
+- **Android**: the companion app, [Deckhand for Coolify on Google Play](https://play.google.com/store/apps/details?id=com.ontech7.coolifyManager)
+- **Website**: [deckhand.losav.cc](https://deckhand.losav.cc)
 
 ## Highlights
 
@@ -36,13 +42,7 @@
 - Works with every Coolify version the app supports: the API version is detected per instance, and features a server lacks are hidden or explained.
 - Server URLs and API tokens are kept in `chrome.storage.sync`, so they follow your Chrome account to every browser signed in with sync on. Use a token you are comfortable having there.
 
-## Quick Start
-
-### From Chrome Web Store
-
-You can download it from [here](https://chromewebstore.google.com/detail/coolify-manager/dmcclgoafojpjaflnggcnmhbenplnmpi)
-
-### From Source (Developer Mode)
+## Install From Source
 
 1. Clone this repository:
    ```bash
@@ -71,7 +71,7 @@ Built by Andrea Losavio • [LinkedIn](https://www.linkedin.com/in/andrea-losavi
 
 ## Disclaimer
 
-This project is a community initiative and is not affiliated with or maintained by the official Coolify team.
+Deckhand for Coolify is an independent community project. It is not affiliated with, endorsed by, or maintained by the Coolify team or coolLabs. "Coolify" is used only to say which platform the extension works with. The extension was called Coolify Manager until December 2026 and was renamed at the Coolify team's request.
 
 ---
 

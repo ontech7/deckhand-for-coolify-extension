@@ -110,7 +110,7 @@ function renderHeader() {
   if (stack.length === 0) {
     setHtml(
       slot("head"),
-      html`<img src="/assets/icon-48.png" alt="" width="22" height="22" /><h2 class="x-title">Coolify Manager</h2>
+      html`<img src="/assets/icon-48.png" alt="" width="22" height="22" /><h2 class="x-title">Deckhand</h2>
         <div class="grp">${ctx?.instance && html`${refresh}${toDashboard}`}</div>`,
     );
     return;

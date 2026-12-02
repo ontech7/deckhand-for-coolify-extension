@@ -1,21 +1,25 @@
 <p align="center">
-  <img src="assets/icon-128.png" alt="Coolify Manager Logo" width="96" height="96">
+  <img src="assets/icon-128.png" alt="Deckhand for Coolify logo" width="96" height="96">
 </p>
 
-<h1 align="center">Coolify Manager</h1>
+<h1 align="center">Deckhand for Coolify</h1>
 
 <p align="center">
   A Chrome extension to manage your <a href="https://coolify.io/">Coolify</a> instances directly from your browser.
 </p>
 
 <p align="center">
+  <sub>Formerly <b>Coolify Manager</b>. An independent community project, not affiliated with, endorsed by, or maintained by the Coolify team.</sub>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Chrome-Extension-DD5144?logo=googlechrome&logoColor=white" alt="Chrome Extension">
- <img src="https://img.shields.io/badge/v-1.5.0-blue" alt="App Version">
+ <img src="https://img.shields.io/badge/v-1.5.1-blue" alt="App Version">
   <img src="https://img.shields.io/badge/License-MIT-61dafb" alt="License">
 </p>
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="Coolify Manager Screenshot" width="600">
+  <img src="assets/screenshot.png" alt="Deckhand for Coolify screenshot" width="600">
 </p>
 
 ## Highlights
@@ -42,7 +46,7 @@ You can download it from [here](https://chromewebstore.google.com/detail/coolify
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/ontech7/coolify-manager-extension.git
+   git clone https://github.com/ontech7/deckhand-extension.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`
 3. Enable **Developer mode** (toggle in the top right corner)

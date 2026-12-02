@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Coolify Manager",
-  "version": "1.5.0",
-  "description": "Manage your Coolify projects directly from your browser",
+  "name": "Deckhand for Coolify",
+  "version": "1.5.1",
+  "description": "Manage your Coolify projects directly from your browser. An independent community project, not affiliated with Coolify.",
   "minimum_chrome_version": "116",
   "permissions": [
     "storage"

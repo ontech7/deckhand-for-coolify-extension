@@ -32,12 +32,12 @@ jobs:
 
           # Create the zip file
           cd extension-build
-          zip -r ../deckhand-extension.zip .
+          zip -r ../deckhand-for-coolify-extension.zip .
           cd ..
 
           # Show what was included
           echo "Files included in the extension:"
-          unzip -l deckhand-extension.zip
+          unzip -l deckhand-for-coolify-extension.zip
 
       - name: Get latest release
         id: get_release
@@ -51,12 +51,12 @@ jobs:
 
       - name: Upload artifact to latest release
         run: |
-          gh release upload ${{ steps.get_release.outputs.tag }} deckhand-extension.zip --clobber
+          gh release upload ${{ steps.get_release.outputs.tag }} deckhand-for-coolify-extension.zip --clobber
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload artifact (for GitHub Actions)
         uses: actions/upload-artifact@v4
         with:
-          name: deckhand-extension
-          path: deckhand-extension.zip
+          name: deckhand-for-coolify-extension
+          path: deckhand-for-coolify-extension.zip

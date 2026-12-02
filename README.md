@@ -46,7 +46,7 @@ You can download it from [here](https://chromewebstore.google.com/detail/coolify
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/ontech7/deckhand-extension.git
+   git clone https://github.com/ontech7/deckhand-for-coolify-extension.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`
 3. Enable **Developer mode** (toggle in the top right corner)

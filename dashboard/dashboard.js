@@ -133,7 +133,7 @@ function renderRail() {
   const instance = ctx.instance;
   setHtml(
     slot("rail"),
-    html`<div class="d-brand"><img src="/assets/icon-48.png" alt="" width="20" height="20" />Coolify Manager</div>
+    html`<div class="d-brand"><img src="/assets/icon-48.png" alt="" width="20" height="20" />Deckhand</div>
       ${SECTIONS.map(
         ({ key, icon: name, label }) =>
           html`<button class="d-nav${view.nav === key ? " on" : ""}" data-action="nav" data-value="${key}"${view.nav === key ? html` aria-current="true"` : ""}>${icon(name, 15)}<span class="d-nav-label">${label}</span>${counts[key] !== undefined && html`<em>${counts[key]}</em>`}</button>`,

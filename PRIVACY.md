@@ -1,14 +1,14 @@
-## Privacy Policy for Coolify Manager (Chrome Extension)
+## Privacy Policy for Deckhand for Coolify (Chrome Extension)
 
-_Last updated: November 6, 2026_
+_Last updated: December 2, 2026_
 
 ## Overview
 
-Coolify Manager is a browser extension that allows users to manage their cloud or self-hosted [Coolify](https://coolify.io/) applications directly from the browser. This privacy policy describes how the extension handles user data.
+Deckhand for Coolify (formerly Coolify Manager) is a browser extension that allows users to manage their cloud or self-hosted [Coolify](https://coolify.io/) applications directly from the browser. This privacy policy describes how the extension handles user data.
 
 ## Data collection
 
-The developer receives no data from Coolify Manager. There are no analytics, telemetry, tracking scripts, or advertising frameworks embedded in the extension. The only third party involved is Google, through Chrome sync and Google Fonts, as described below.
+The developer receives no data from Deckhand for Coolify. There are no analytics, telemetry, tracking scripts, or advertising frameworks embedded in the extension. The only third party involved is Google, through Chrome sync and Google Fonts, as described below.
 
 ## Data stored by the extension
 
@@ -60,7 +60,7 @@ The broad host permission is required because Coolify is a self-hosted platform 
 
 ## Data sharing
 
-Coolify Manager does **not** sell any user data. Data leaves your browser only through:
+Deckhand for Coolify does **not** sell any user data. Data leaves your browser only through:
 - API requests sent directly to your own Coolify server(s).
 - Chrome sync, which copies your settings, API tokens included, through your Google account when sync is on.
 - Font loading from Google Fonts, which receives your IP address and user agent, and no configuration data.
@@ -78,7 +78,7 @@ Any changes to this privacy policy will be reflected in this document with an up
 ## Disclaimer
 
 **Coolify** is a third-party platform owned and operated by its respective owners.  
-**Coolify Manager** is an independent browser extension and is not affiliated with, endorsed by, or officially connected to Coolify.  
+**Deckhand for Coolify** is an independent browser extension and is not affiliated with, endorsed by, or officially connected to Coolify.  
 The extension acts solely as a client-side tool to provide a faster and more convenient way to interact with and manage existing Coolify instances configured by the user.  
 
 ## Contact

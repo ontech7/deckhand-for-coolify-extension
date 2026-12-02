@@ -1,3 +1,8 @@
+## v1.5.1
+
+### Changes
+- Renamed from Coolify Manager to Deckhand for Coolify, at the Coolify team's request, to make clear it is an independent community project and not an official Coolify product. Saved instances and settings are kept.
+
 ## v1.5.0
 
 ### Features
